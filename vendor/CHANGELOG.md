@@ -1,3 +1,7 @@
+## 2.4.4
+
+> Changelog pending — please review the diff manually.
+
 ## 2.0.1
 
 ### Added
